@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="116" fill="#111111" />
+  <!-- Geometric block M, same stem weight/height as Forma F mark -->
+  <path d="M118 384V128H176L224 224L272 128H330V384H272V210L224 300L176 210V384Z" fill="#F5F5F3" />
+  <!-- Coral signature accent dot, same as Forma -->
+  <circle cx="388" cy="362" r="27" fill="#E8603C" />
+</svg>

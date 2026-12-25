@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F4F1E8" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='116' fill='%23111111'/%3E%3Cpath d='M118 384V128H176L224 224L272 128H330V384H272V210L224 300L176 210V384Z' fill='%23F5F5F3'/%3E%3Ccircle cx='388' cy='362' r='27' fill='%23E8603C'/%3E%3C/svg%3E" />
+    <title>Minute</title>
+    <meta name="description" content="A brutally minimal, Swiss-editorial focus timer with Do Not Disturb except calls, curved arc duration picker, and reality-check quit flow." />
+    <meta property="og:title" content="Minute" />
+    <meta property="og:description" content="A brutally minimal, Swiss-editorial focus timer with Do Not Disturb except calls, curved arc duration picker, and reality-check quit flow." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="module" crossorigin src="/assets/index-C-QMt6GH.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CT0KYruF.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // v1.0.5 startup watchdog: if the bundle fails to render (stale cache
+      // after an upgrade), reload once, then show a recovery message
+      // instead of a blank screen Android calls a bug.
+      window.setTimeout(function () {
+        var root = document.getElementById('root');
+        if (root && root.childElementCount === 0) {
+          try {
+            if (!window.sessionStorage.getItem('minute_startup_retry')) {
+              window.sessionStorage.setItem('minute_startup_retry', '1');
+              window.location.reload();
+              return;
+            }
+          } catch (e) { /* ignore */ }
+          root.innerHTML = '<div style="padding:28px;font-family:system-ui,sans-serif;color:#1A1A18;background:#F4F1E8;min-height:100%"><h1 style="font-size:26px;margin:0 0 12px">Minute hit a snag.</h1><p style="color:#5A5852;line-height:1.5">Tap reload. Your tasks and music stay on this phone.</p><button onclick="window.location.reload()" style="min-height:48px;padding:0 22px;background:#1A1A18;color:#F4F1E8;border:none;font-weight:700;letter-spacing:.14em">RELOAD MINUTE</button></div>';
+        } else {
+          try { window.sessionStorage.removeItem('minute_startup_retry'); } catch (e) { /* ignore */ }
+        }
+      }, 6000);
+    </script>
+  </body>
+</html>
