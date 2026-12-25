@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+*.keystore
+*.jks
+android/build/
+android/Minute.apk
+.DS_Store
